@@ -20,6 +20,15 @@ Results-driven HR professional with 1.3+ years of corporate experience in end-to
 
 ## WORK EXPERIENCE
 
+### HR Executive — Vahmine Technologies
+*Current*
+- Managing end-to-end recruitment, including sourcing, screening, and interview coordination.
+- Handling employee onboarding, documentation, and offboarding activities.
+- Managing employee attendance, leave records, and payroll coordination.
+- Coordinating performance appraisals, KRAs and KPIs, and preparing employee work utilisation & productivity reports.
+- Coordinating company audits, ensuring HR compliance, implementing HR policies, and maintaining employee records & HR MIS databases.
+- Organising employee engagement activities, training programmes, and handling employee grievances & day-to-day HR operations.
+
 ### Junior Officer (Human Resources) — Manappuram Finance Ltd (H.O.), Thrissur
 *March 2024 – June 2025*
 - Managed end-to-end recruitment lifecycle including candidate sourcing, screening, interview scheduling, and stakeholder follow-ups.
