@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shilpa M — CV Format Options</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root[data-theme="light"] { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --border: #e2e8f0; --accent: #1b365d; }
+    :root[data-theme="dark"] { --bg: #0b1120; --card: #162033; --text: #f1f5f9; --muted: #94a3b8; --border: #26344d; --accent: #2dd4bf; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); color: var(--text); padding: 32px 24px; transition: background 0.3s ease, color 0.3s ease; }
+    .wrap { max-width: 1060px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; margin-bottom: 30px; }
+    h1 { font-size: 1.9rem; font-weight: 800; }
+    .btn { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--text); text-decoration: none; font-size: 0.84rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+    .btn-primary { background: var(--accent); color: #fff; border-color: transparent; }
+    :root[data-theme="dark"] .btn-primary { color: #09121e; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px; transition: transform 0.25s ease; }
+    .card:hover { transform: translateY(-4px); }
+    .tag { align-self: flex-start; font-size: 0.74rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: rgba(45, 212, 191, 0.14); color: var(--accent); }
+    .card h2 { font-size: 1.12rem; }
+    .card p { font-size: 0.89rem; color: var(--muted); flex: 1; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Shilpa M &mdash; CV Format Options</h1>
+        <p style="color:var(--muted);font-size:0.94rem;">Choose any CV layout to preview, print/save as 1-page A4 PDF, or download in Word / Markdown.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <button class="btn" id="themeBtn">&#x263E; Dark</button>
+        <a href="index.html" class="btn">Back to Portfolio</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Best for Job Portals (ATS)</span>
+        <h2>1. Classic ATS Standard</h2>
+        <p>Single-column navy &amp; slate layout engineered for 100% clean Applicant Tracking System parsing.</p>
+        <div class="actions">
+          <a href="shilpa-hr-resume.html?print=1" target="_blank" class="btn btn-primary">Download PDF</a>
+          <a href="shilpa-hr-resume.html" target="_blank" class="btn">Preview</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="tag">Executive Visual</span>
+        <h2>2. Modern Two-Column Sidebar</h2>
+        <p>Deep navy left sidebar for skills, tools, and certifications paired with a clean experience column.</p>
+        <div class="actions">
+          <a href="cv-modern-sidebar.html?print=1" target="_blank" class="btn btn-primary">Download PDF</a>
+          <a href="cv-modern-sidebar.html" target="_blank" class="btn">Preview</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="tag">Corporate / MNC</span>
+        <h2>3. Minimalist Editorial</h2>
+        <p>Timeless black-and-white serif typography with hairline dividers for traditional corporate applications.</p>
+        <div class="actions">
+          <a href="cv-minimal-editorial.html?print=1" target="_blank" class="btn btn-primary">Download PDF</a>
+          <a href="cv-minimal-editorial.html" target="_blank" class="btn">Preview</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="tag">HR Analytics &amp; TA</span>
+        <h2>4. Impact &amp; KPI Highlight</h2>
+        <p>Teal executive header with a 4-metric KPI strip (500+, 80%, 300+, 50+) right at the top.</p>
+        <div class="actions">
+          <a href="cv-impact-focused.html?print=1" target="_blank" class="btn btn-primary">Download PDF</a>
+          <a href="cv-impact-focused.html" target="_blank" class="btn">Preview</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="tag">Editable Formats</span>
+        <h2>5. Word (.doc) &amp; Markdown</h2>
+        <p>Download an editable Microsoft Word-compatible document or plain Markdown text for Naukri &amp; LinkedIn.</p>
+        <div class="actions">
+          <button class="btn btn-primary" id="downloadDoc">Download Word (.doc)</button>
+          <a href="Shilpa_M_HR_Resume.md" download="Shilpa_M_HR_Resume.md" class="btn">Download .md</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const r = document.documentElement, b = document.getElementById('themeBtn');
+    const set = (t) => { r.dataset.theme = t; localStorage.setItem('shilpa-cv-opts', t); b.innerHTML = t === 'dark' ? '&#x2600; Light' : '&#x263E; Dark'; };
+    set(localStorage.getItem('shilpa-cv-opts') || 'light');
+    b.onclick = () => set(r.dataset.theme === 'dark' ? 'light' : 'dark');
+
+    document.getElementById('downloadDoc').addEventListener('click', async () => {
+      try {
+        const res = await fetch('shilpa-hr-resume.html');
+        const html = await res.text();
+        const blob = new Blob(['\ufeff', html], { type: 'application/msword' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'Shilpa_M_HR_Resume.doc';
+        a.click();
+        URL.revokeObjectURL(a.href);
+      } catch {
+        window.open('shilpa-hr-resume.html', '_blank');
+      }
+    });
+  </script>
+</body>
+</html>

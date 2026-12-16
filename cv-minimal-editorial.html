@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shilpa M - Minimalist Corporate HR CV</title>
+  <style>
+    @page { size: A4; margin: 11mm 14mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      color: #111111; background: #ffffff; font-size: 9.6pt; line-height: 1.4;
+    }
+    .page { max-width: 210mm; margin: 0 auto; }
+    .header { text-align: center; border-bottom: 1.5px solid #111; padding-bottom: 8px; margin-bottom: 10px; }
+    .name { font-size: 20pt; font-weight: 700; letter-spacing: 1.2px; }
+    .contact { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.6pt; color: #333; margin-top: 4px; }
+    .contact a { color: #111; text-decoration: none; }
+    .sec { margin-bottom: 9px; }
+    .sec-title {
+      font-family: 'Segoe UI', Arial, sans-serif; font-size: 9.5pt; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 1px; border-bottom: 1px solid #888;
+      padding-bottom: 2px; margin-bottom: 5px;
+    }
+    .row-head { display: flex; justify-content: space-between; align-items: baseline; font-weight: 700; }
+    .date { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.6pt; font-weight: 600; color: #333; }
+    ul { padding-left: 16px; margin-top: 3px; display: grid; gap: 2.5px; }
+    @media screen {
+      body { background: #f3f4f6; padding: 18px; }
+      .page { background: #fff; padding: 12mm 14mm; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+    }
+    @media screen and (max-width: 680px) {
+      body { padding: 8px; }
+      .page { padding: 16px; }
+      .row-head { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="name">SHILPA M</div>
+      <div class="contact">
+        Bengaluru, Karnataka &nbsp;|&nbsp; +91 7994670032 &nbsp;|&nbsp;
+        <a href="mailto:shilpam2413@gmail.com">shilpam2413@gmail.com</a> &nbsp;|&nbsp;
+        <a href="https://www.linkedin.com/in/shilpam12345">linkedin.com/in/shilpam12345</a>
+      </div>
+    </header>
+
+    <section class="sec">
+      <div class="sec-title">Professional Summary</div>
+      <p style="text-align:justify;">Results-driven HR professional with 1.3+ years of experience in end-to-end recruitment, onboarding (500+ hires), HR analytics, and performance management. Proficient in HRMS software, employee record administration, payroll processing, and branch-level policy compliance. Proven record of reducing Pan-India staff shortages by 80% through structured vacancy tracking and quarterly dashboards.</p>
+    </section>
+
+    <section class="sec">
+      <div class="sec-title">Work Experience</div>
+      <div class="row-head">
+        <span>Junior Officer (Human Resources) &mdash; Manappuram Finance Ltd (H.O.), Thrissur</span>
+        <span class="date">March 2024 &ndash; June 2025</span>
+      </div>
+      <ul>
+        <li>Handled end-to-end recruitment including sourcing, screening candidates, scheduling interviews, and managing follow-ups.</li>
+        <li>Facilitated onboarding, documentation, and induction for <strong>500+ new hires</strong>, ensuring policy compliance.</li>
+        <li>Conducted online assessments for new hires and managed National Internship Programs as SPOC for <strong>300+ candidates</strong>.</li>
+        <li>Led Pan-India vacancy tracking initiatives, reducing staff shortage by <strong>80%</strong>.</li>
+        <li>Prepared quarterly dashboards (Excel &amp; Power BI) tracking attrition, joining trends, and manpower gaps.</li>
+        <li>Assisted in departmental restructuring and developed updated organisational hierarchy charts.</li>
+        <li>Coordinated performance appraisals by collecting KRAs and defining KPIs for <strong>50+ roles</strong>.</li>
+        <li>Administered HRMS employee records, supported payroll processing, and ensured branch-level HR compliance.</li>
+      </ul>
+    </section>
+
+    <section class="sec">
+      <div class="sec-title">Internship</div>
+      <div class="row-head"><span>Human Resource Intern &mdash; Carewell Hospital, Kasaragod</span></div>
+      <ul><li>Supported hospital HR operations, employee record maintenance, and onboarding coordination.</li></ul>
+    </section>
+
+    <section class="sec">
+      <div class="sec-title">Education</div>
+      <div class="row-head"><span>Master of Business Administration (MBA) &ndash; HR &amp; Marketing</span><span class="date">2021 &ndash; 2023</span></div>
+      <p style="margin-bottom:4px;">A. J. Institute of Management (Mangalore University) &mdash; 73%</p>
+      <div class="row-head"><span>Bachelor of Commerce (B.Com &ndash; Co-operation)</span><span class="date">2018 &ndash; 2021</span></div>
+      <p>GPMGC Manjeshwar (Kannur University) &mdash; 82%</p>
+    </section>
+
+    <section class="sec">
+      <div class="sec-title">Key Skills &amp; Languages</div>
+      <p><strong>HR &amp; Ops:</strong> Talent Acquisition, Onboarding, HRMS, Payroll Processing, KRA/KPI Performance Management, HR Dashboards, Employee Engagement</p>
+      <p style="margin-top:3px;"><strong>Tools &amp; Languages:</strong> Power BI, Microsoft Office (Excel, Word, PowerPoint) &bull; English, Kannada, Hindi, Malayalam, Tamil</p>
+    </section>
+
+    <section class="sec">
+      <div class="sec-title">Projects &amp; Certifications</div>
+      <ul>
+        <li><strong>Projects:</strong> Career progression &amp; planning (Cygnus Solutions Pvt. Ltd.); Mobile data consumption among youth before and after lockdown.</li>
+        <li><strong>Certifications:</strong> CPBFI Training (96 Hours) by Bajaj Finserv Ltd; Human Resource Management; Microsoft Excel.</li>
+      </ul>
+    </section>
+  </div>
+  <script>
+    if (window.location.search.includes('print=1')) {
+      window.addEventListener('load', () => setTimeout(() => window.print(), 250));
+    }
+  </script>
+</body>
+</html>
