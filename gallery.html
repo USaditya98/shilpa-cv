@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shilpa M — 5 HR Portfolio Themes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root[data-theme="light"] { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --border: #e2e8f0; --accent: #1b365d; }
+    :root[data-theme="dark"] { --bg: #0b1120; --card: #162033; --text: #f1f5f9; --muted: #94a3b8; --border: #26344d; --accent: #38bdf8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); color: var(--text); padding: 32px 24px; transition: background 0.3s ease, color 0.3s ease; }
+    .wrap { max-width: 1060px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; margin-bottom: 32px; }
+    h1 { font-size: 1.9rem; font-weight: 800; }
+    .btn { padding: 9px 18px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--text); text-decoration: none; font-size: 0.86rem; font-weight: 700; cursor: pointer; }
+    .btn-primary { background: var(--accent); color: #fff; border-color: transparent; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 12px; transition: transform 0.25s ease; }
+    .card:hover { transform: translateY(-4px); }
+    .swatch { height: 64px; border-radius: 14px; }
+    .card h2 { font-size: 1.15rem; }
+    .card p { font-size: 0.9rem; color: var(--muted); flex: 1; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Shilpa M &mdash; 5 HR Portfolio Themes</h1>
+        <p style="color:var(--muted);font-size:0.94rem;">Every theme includes Light/Dark mode, soft animations, and 1-click PDF CV download.</p>
+      </div>
+      <div style="display:flex;gap:10px;">
+        <button class="btn" id="themeBtn">&#x263E; Dark</button>
+        <a href="shilpa-hr-resume.html?print=1" target="_blank" class="btn btn-primary">Download CV (PDF)</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <div class="swatch" style="background:linear-gradient(135deg,#faf9f6,#1b365d,#2a6f6b);"></div>
+        <h2>1. Warm Editorial</h2>
+        <p>Classic executive serif &amp; navy palette with warm alabaster light mode and midnight navy dark mode.</p>
+        <a href="portfolio-1-editorial.html" class="btn btn-primary">Open Theme 1</a>
+      </div>
+
+      <div class="card">
+        <div class="swatch" style="background:linear-gradient(135deg,#eef4ff,#4f46e5,#0d9488);"></div>
+        <h2>2. Aurora Glassmorphism</h2>
+        <p>Frosted glass cards over soft indigo &amp; teal ambient gradients in both light and cosmic dark modes.</p>
+        <a href="portfolio-2-glass.html" class="btn btn-primary">Open Theme 2</a>
+      </div>
+
+      <div class="card">
+        <div class="swatch" style="background:linear-gradient(135deg,#ffffff,#111111,#d95d39);"></div>
+        <h2>3. Swiss Minimalist</h2>
+        <p>Clean editorial grid with hairline borders and sharp burnt-orange accents.</p>
+        <a href="portfolio-3-minimal.html" class="btn btn-primary">Open Theme 3</a>
+      </div>
+
+      <div class="card">
+        <div class="swatch" style="background:linear-gradient(135deg,#f4f6f1,#2d4f43,#b88642);"></div>
+        <h2>4. Botanical Sage</h2>
+        <p>Calm, people-first sage green &amp; warm gold typography for HR leadership roles.</p>
+        <a href="portfolio-4-botanical.html" class="btn btn-primary">Open Theme 4</a>
+      </div>
+
+      <div class="card">
+        <div class="swatch" style="background:linear-gradient(135deg,#f1f5f9,#0284c7,#0f172a);"></div>
+        <h2>5. Modern Bento Grid</h2>
+        <p>Contemporary dashboard-style Bento layout with crisp sky-blue &amp; obsidian dark mode.</p>
+        <a href="portfolio-5-bento.html" class="btn btn-primary">Open Theme 5</a>
+      </div>
+    </div>
+  </div>
+  <script>
+    const r = document.documentElement, b = document.getElementById('themeBtn');
+    const set = (t) => { r.dataset.theme = t; localStorage.setItem('shilpa-gallery', t); b.innerHTML = t === 'dark' ? '&#x2600; Light' : '&#x263E; Dark'; };
+    set(localStorage.getItem('shilpa-gallery') || 'light');
+    b.onclick = () => set(r.dataset.theme === 'dark' ? 'light' : 'dark');
+  </script>
+</body>
+</html>

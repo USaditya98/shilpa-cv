@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shilpa M — Aurora Glass HR Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root[data-theme="light"] {
+      --bg: linear-gradient(135deg, #eef4ff 0%, #f5f0ff 50%, #ecfdf5 100%);
+      --glass: rgba(255, 255, 255, 0.62);
+      --glass-border: rgba(255, 255, 255, 0.85);
+      --text: #182230;
+      --muted: #4b5565;
+      --accent: #4f46e5;
+      --accent-2: #0d9488;
+      --shadow: 0 20px 45px rgba(79, 70, 229, 0.1);
+    }
+    :root[data-theme="dark"] {
+      --bg: linear-gradient(135deg, #090d1a 0%, #15112c 50%, #091d1c 100%);
+      --glass: rgba(22, 27, 46, 0.62);
+      --glass-border: rgba(255, 255, 255, 0.12);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #818cf8;
+      --accent-2: #2dd4bf;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); background-attachment: fixed; color: var(--text); min-height: 100vh; line-height: 1.6; transition: color 0.3s ease; }
+    .aura { position: fixed; inset: 0; pointer-events: none; z-index: -1; overflow: hidden; }
+    .orb { position: absolute; border-radius: 50%; filter: blur(90px); opacity: 0.45; animation: drift 14s ease-in-out infinite alternate; }
+    .o1 { width: 380px; height: 380px; background: var(--accent); top: -80px; left: -60px; opacity: 0.22; }
+    .o2 { width: 360px; height: 360px; background: var(--accent-2); bottom: -80px; right: -40px; opacity: 0.22; animation-delay: -6s; }
+    @keyframes drift { to { transform: translate(30px, 24px) scale(1.08); } }
+
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 24px; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; padding: 14px 22px;
+      background: var(--glass); backdrop-filter: blur(18px); border: 1px solid var(--glass-border);
+      border-radius: 999px; box-shadow: var(--shadow); margin-bottom: 32px;
+    }
+    .logo { font-weight: 800; font-size: 1.15rem; letter-spacing: -0.3px; }
+    .logo span { color: var(--accent); }
+    .btn {
+      padding: 9px 18px; border-radius: 999px; font-weight: 600; font-size: 0.86rem; text-decoration: none;
+      border: 1px solid var(--glass-border); background: var(--glass); color: var(--text); cursor: pointer;
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-grad { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; border: none; }
+
+    .glass-card {
+      background: var(--glass); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--glass-border); border-radius: 24px; padding: 28px; box-shadow: var(--shadow);
+      transition: transform 0.3s ease;
+    }
+    .glass-card:hover { transform: translateY(-4px); }
+
+    .hero { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 22px; margin-bottom: 22px; }
+    .pill-tag { display: inline-block; padding: 5px 12px; border-radius: 999px; background: rgba(79, 70, 229, 0.14); color: var(--accent); font-size: 0.78rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; line-height: 1.12; margin-bottom: 14px; }
+    .grad-text { background: linear-gradient(135deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-bottom: 22px; }
+    .stat-val { font-size: 2rem; font-weight: 800; }
+    .stat-lbl { font-size: 0.82rem; color: var(--muted); }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-bottom: 22px; }
+    ul { padding-left: 18px; display: grid; gap: 8px; color: var(--muted); font-size: 0.93rem; }
+    ul strong { color: var(--text); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .chip { padding: 6px 12px; border-radius: 12px; background: rgba(128, 128, 128, 0.1); font-size: 0.82rem; font-weight: 600; }
+    .reveal { opacity: 0; transform: translateY(18px); transition: all 0.65s ease; }
+    .reveal.show { opacity: 1; transform: translateY(0); }
+    @media (max-width: 860px) { .hero, .stats, .grid-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="aura"><div class="orb o1"></div><div class="orb o2"></div></div>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="logo">Shilpa <span>M.</span></div>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <button class="btn" id="themeBtn">&#x263E; Dark</button>
+        <a href="shilpa-hr-resume.html?print=1" target="_blank" class="btn btn-grad">Download CV</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="glass-card">
+        <span class="pill-tag">Theme 2 &bull; Aurora Glass</span>
+        <h1>HR Strategist &amp; <span class="grad-text">Talent Operations</span> Specialist</h1>
+        <p style="color:var(--muted);margin-bottom:22px;">1.3+ years driving end-to-end hiring, 500+ onboardings, Power BI workforce dashboards, and KRA/KPI appraisals across Pan-India operations.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <a href="shilpa-hr-resume.html?print=1" target="_blank" class="btn btn-grad">Download CV (PDF)</a>
+          <a href="https://www.linkedin.com/in/shilpam12345" target="_blank" rel="noopener" class="btn">LinkedIn</a>
+          <a href="gallery.html" class="btn">All 5 Themes</a>
+        </div>
+      </div>
+
+      <div class="glass-card" style="display:flex;flex-direction:column;justify-content:center;gap:10px;">
+        <div style="font-size:1.25rem;font-weight:800;">Shilpa M</div>
+        <div style="color:var(--accent-2);font-weight:600;font-size:0.9rem;">Bengaluru, Karnataka</div>
+        <div style="font-size:0.88rem;color:var(--muted);">+91 7994670032<br>shilpam2413@gmail.com<br>MBA (HR &amp; Marketing) &bull; 73%</div>
+      </div>
+    </section>
+
+    <section class="stats reveal">
+      <div class="glass-card"><div class="stat-val grad-text">500+</div><div class="stat-lbl">New Hires Onboarded</div></div>
+      <div class="glass-card"><div class="stat-val grad-text">80%</div><div class="stat-lbl">Staff Shortage Reduced</div></div>
+      <div class="glass-card"><div class="stat-val grad-text">300+</div><div class="stat-lbl">Internship Candidates</div></div>
+      <div class="glass-card"><div class="stat-val grad-text">50+</div><div class="stat-lbl">KRA/KPI Roles Defined</div></div>
+    </section>
+
+    <section class="grid-2 reveal">
+      <div class="glass-card">
+        <h2 style="font-size:1.15rem;margin-bottom:4px;">Manappuram Finance Ltd (H.O.)</h2>
+        <p style="color:var(--accent);font-size:0.86rem;font-weight:600;margin-bottom:12px;">Junior Officer (HR) &bull; Mar 2024 &ndash; Jun 2025</p>
+        <ul>
+          <li>End-to-end recruitment, screening, scheduling &amp; follow-ups.</li>
+          <li>Onboarded <strong>500+ hires</strong> &amp; led National Internship SPOC (<strong>300+</strong>).</li>
+          <li>Reduced Pan-India shortage by <strong>80%</strong> with quarterly Power BI dashboards.</li>
+          <li>Defined KRAs/KPIs for <strong>50+ roles</strong>; managed HRMS &amp; payroll.</li>
+        </ul>
+      </div>
+
+      <div class="glass-card">
+        <h2 style="font-size:1.15rem;margin-bottom:10px;">Skills, Internship &amp; Education</h2>
+        <p style="font-size:0.9rem;color:var(--muted);"><strong>Carewell Hospital, Kasaragod:</strong> Human Resource Intern supporting hospital HR records &amp; onboarding.</p>
+        <p style="font-size:0.9rem;color:var(--muted);margin-top:8px;"><strong>Education:</strong> MBA HR &amp; Marketing (73%, 2023) &bull; B.Com (82%, 2021)</p>
+        <div class="chips">
+          <span class="chip">Talent Acquisition</span><span class="chip">HRMS</span><span class="chip">Power BI</span>
+          <span class="chip">Excel</span><span class="chip">Payroll</span><span class="chip">KRAs/KPIs</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const r = document.documentElement, b = document.getElementById('themeBtn');
+    const set = (t) => { r.dataset.theme = t; localStorage.setItem('shilpa-theme-2', t); b.innerHTML = t === 'dark' ? '&#x2600; Light' : '&#x263E; Dark'; };
+    set(localStorage.getItem('shilpa-theme-2') || 'light');
+    b.onclick = () => set(r.dataset.theme === 'dark' ? 'light' : 'dark');
+    const obs = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && e.target.classList.add('show')), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach((el) => obs.observe(el));
+  </script>
+</body>
+</html>

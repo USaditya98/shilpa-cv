@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shilpa M — Modern Bento HR Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root[data-theme="light"] {
+      --bg: #f1f5f9;
+      --tile: #ffffff;
+      --tile-alt: #0f172a;
+      --tile-alt-text: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --border: #e2e8f0;
+    }
+    :root[data-theme="dark"] {
+      --bg: #09090b;
+      --tile: #18181b;
+      --tile-alt: #0284c7;
+      --tile-alt-text: #ffffff;
+      --text: #fafafa;
+      --muted: #a1a1aa;
+      --accent: #38bdf8;
+      --border: #27272a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; transition: background 0.3s ease, color 0.3s ease; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 24px; }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+    .btn { padding: 9px 18px; border-radius: 12px; border: 1px solid var(--border); background: var(--tile); color: var(--text); text-decoration: none; font-size: 0.85rem; font-weight: 700; cursor: pointer; transition: transform 0.22s ease; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-accent { background: var(--accent); color: #fff; border-color: transparent; }
+
+    .bento { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .tile { background: var(--tile); border: 1px solid var(--border); border-radius: 22px; padding: 24px; transition: transform 0.3s ease, border-color 0.3s ease; }
+    .tile:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .span-2 { grid-column: span 2; }
+    .span-3 { grid-column: span 3; }
+    .span-4 { grid-column: span 4; }
+    .dark-tile { background: var(--tile-alt); color: var(--tile-alt-text); border-color: transparent; }
+
+    h1 { font-size: clamp(1.9rem, 3.5vw, 2.7rem); font-weight: 800; letter-spacing: -0.6px; line-height: 1.12; margin: 10px 0 12px; }
+    .big-num { font-size: 2.3rem; font-weight: 800; color: var(--accent); line-height: 1; margin-bottom: 6px; }
+    .tag { display: inline-block; padding: 4px 11px; border-radius: 999px; background: rgba(2, 132, 199, 0.14); color: var(--accent); font-size: 0.76rem; font-weight: 700; }
+    ul { padding-left: 18px; display: grid; gap: 7px; color: var(--muted); font-size: 0.92rem; margin-top: 10px; }
+    ul strong { color: var(--text); }
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+    .chip { padding: 5px 11px; border-radius: 10px; background: var(--bg); border: 1px solid var(--border); font-size: 0.8rem; font-weight: 600; }
+    @media (max-width: 900px) { .bento { grid-template-columns: 1fr; } .span-2, .span-3, .span-4 { grid-column: span 1; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top">
+      <div style="font-weight:800;font-size:1.15rem;">SHILPA M <span style="color:var(--accent);">/ BENTO</span></div>
+      <div style="display:flex;gap:8px;">
+        <button class="btn" id="themeBtn">&#x263E; Dark</button>
+        <a href="shilpa-hr-resume.html?print=1" target="_blank" class="btn btn-accent">Download CV</a>
+      </div>
+    </div>
+
+    <div class="bento">
+      <div class="tile span-3">
+        <span class="tag">Theme 5 &bull; Modern Bento Grid</span>
+        <h1>HR Professional driving Recruitment, Onboarding &amp; People Analytics.</h1>
+        <p style="color:var(--muted);max-width:620px;margin-bottom:18px;">1.3+ years at Manappuram Finance Ltd (H.O.) managing end-to-end hiring, 500+ onboardings, Power BI dashboards, KRA/KPI appraisals, and HRMS payroll.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <a href="shilpa-hr-resume.html?print=1" target="_blank" class="btn btn-accent">Download CV (PDF)</a>
+          <a href="https://www.linkedin.com/in/shilpam12345" target="_blank" rel="noopener" class="btn">LinkedIn</a>
+          <a href="gallery.html" class="btn">All 5 Themes</a>
+        </div>
+      </div>
+
+      <div class="tile dark-tile">
+        <div style="font-size:0.8rem;opacity:0.8;text-transform:uppercase;letter-spacing:1px;">Contact</div>
+        <h3 style="margin:8px 0 12px;font-size:1.25rem;">Bengaluru, India</h3>
+        <p style="font-size:0.88rem;opacity:0.9;">+91 7994670032<br>shilpam2413@gmail.com<br>MBA (HR &amp; Marketing)</p>
+      </div>
+
+      <div class="tile"><div class="big-num">500+</div><div style="font-size:0.85rem;color:var(--muted);">New Hires Onboarded</div></div>
+      <div class="tile"><div class="big-num">80%</div><div style="font-size:0.85rem;color:var(--muted);">Staff Shortage Reduced</div></div>
+      <div class="tile"><div class="big-num">300+</div><div style="font-size:0.85rem;color:var(--muted);">Interns Managed (SPOC)</div></div>
+      <div class="tile"><div class="big-num">50+</div><div style="font-size:0.85rem;color:var(--muted);">KRA &amp; KPI Roles</div></div>
+
+      <div class="tile span-2">
+        <h2 style="font-size:1.15rem;">Manappuram Finance Ltd (H.O.), Thrissur</h2>
+        <p style="color:var(--accent);font-size:0.84rem;font-weight:700;">Junior Officer (HR) &bull; March 2024 &ndash; June 2025</p>
+        <ul>
+          <li>End-to-end recruitment, screening, scheduling &amp; assessments.</li>
+          <li>Onboarded <strong>500+ hires</strong>; SPOC for National Internship (<strong>300+</strong>).</li>
+          <li>Pan-India vacancy tracking reducing shortage by <strong>80%</strong>.</li>
+          <li>Power BI dashboards, KRAs/KPIs (<strong>50+ roles</strong>), HRMS &amp; payroll.</li>
+        </ul>
+      </div>
+
+      <div class="tile span-2">
+        <h2 style="font-size:1.15rem;">Skills, Internship &amp; Education</h2>
+        <p style="font-size:0.9rem;color:var(--muted);margin-top:8px;"><strong>Internship:</strong> Human Resource Intern &mdash; Carewell Hospital, Kasaragod</p>
+        <p style="font-size:0.9rem;color:var(--muted);margin-top:6px;"><strong>Education:</strong> MBA HR &amp; Marketing (73%, 2023) &bull; B.Com (82%, 2021)</p>
+        <div class="chips">
+          <span class="chip">Talent Acquisition</span><span class="chip">HRMS</span><span class="chip">Power BI</span>
+          <span class="chip">MS Excel</span><span class="chip">Payroll</span><span class="chip">KRAs &amp; KPIs</span>
+          <span class="chip">5 Languages</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const r = document.documentElement, b = document.getElementById('themeBtn');
+    const set = (t) => { r.dataset.theme = t; localStorage.setItem('shilpa-theme-5', t); b.innerHTML = t === 'dark' ? '&#x2600; Light' : '&#x263E; Dark'; };
+    set(localStorage.getItem('shilpa-theme-5') || 'light');
+    b.onclick = () => set(r.dataset.theme === 'dark' ? 'light' : 'dark');
+  </script>
+</body>
+</html>

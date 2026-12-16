@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shilpa M - HR Resume</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 10mm 13mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Calibri, Arial, sans-serif;
+      color: #1f2937;
+      background: #ffffff;
+      font-size: 9.6pt;
+      line-height: 1.38;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 210mm;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      border-bottom: 2px solid #1b365d;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+    }
+
+    .name {
+      font-size: 20pt;
+      font-weight: 700;
+      color: #1b365d;
+      letter-spacing: 0.8px;
+      line-height: 1.1;
+    }
+
+    .headline {
+      font-size: 10pt;
+      font-weight: 600;
+      color: #374151;
+      margin-top: 2px;
+      margin-bottom: 5px;
+    }
+
+    .contact {
+      font-size: 8.8pt;
+      color: #4b5563;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+    }
+
+    .contact a {
+      color: #1b365d;
+      text-decoration: none;
+    }
+
+    /* Section Headings */
+    .section {
+      margin-bottom: 9px;
+    }
+
+    .section-title {
+      font-size: 10.2pt;
+      font-weight: 700;
+      color: #1b365d;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 2px;
+      margin-bottom: 5px;
+    }
+
+    /* Summary */
+    .summary {
+      text-align: justify;
+      color: #1f2937;
+    }
+
+    /* Experience & Education Items */
+    .entry {
+      margin-bottom: 6px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      color: #111827;
+      font-size: 9.8pt;
+    }
+
+    .entry-org {
+      font-weight: 600;
+      color: #1b365d;
+    }
+
+    .entry-date {
+      font-size: 8.8pt;
+      font-weight: 600;
+      color: #4b5563;
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      font-size: 9.1pt;
+      color: #374151;
+      margin-top: 1px;
+    }
+
+    ul {
+      margin-top: 4px;
+      padding-left: 16px;
+    }
+
+    li {
+      margin-bottom: 2.5px;
+      text-align: left;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Skills */
+    .skill-row {
+      margin-bottom: 3px;
+    }
+
+    .skill-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .skill-label {
+      font-weight: 700;
+      color: #111827;
+    }
+
+    /* Two-column compact bottom for Projects & Certifications */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 14px;
+    }
+
+    @media screen {
+      body {
+        background: #f3f4f6;
+        padding: 20px;
+      }
+      .page {
+        background: #ffffff;
+        padding: 12mm 14mm;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      }
+    }
+
+    @media screen and (max-width: 680px) {
+      body {
+        padding: 8px;
+      }
+      .page {
+        padding: 16px;
+      }
+      .entry-header {
+        flex-direction: column;
+        gap: 2px;
+      }
+      .two-col {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- HEADER -->
+    <header class="header">
+      <div class="name">SHILPA M</div>
+      <div class="headline">HR Professional &nbsp;|&nbsp; Talent Acquisition &bull; HR Operations &bull; HR Analytics &bull; Performance Management</div>
+      <div class="contact">
+        <span>Bengaluru, Karnataka</span>
+        <span>&bull;</span>
+        <span>+91 7994670032</span>
+        <span>&bull;</span>
+        <a href="mailto:shilpam2413@gmail.com">shilpam2413@gmail.com</a>
+        <span>&bull;</span>
+        <a href="https://www.linkedin.com/in/shilpam12345">linkedin.com/in/shilpam12345</a>
+      </div>
+    </header>
+
+    <!-- PROFESSIONAL SUMMARY -->
+    <section class="section">
+      <div class="section-title">Professional Summary</div>
+      <p class="summary">
+        Results-driven HR professional with 1.3+ years of corporate experience in end-to-end recruitment, large-scale onboarding (500+ hires), HR analytics, and performance management. Skilled in HRMS administration, employee record management, payroll processing, and branch-level HR compliance. Proven track record of reducing Pan-India staff shortages by 80% through data-driven vacancy tracking and quarterly manpower dashboards. Seeking an HR Executive / HR Generalist role in a growth-oriented organisation.
+      </p>
+    </section>
+
+    <!-- CORE COMPETENCIES & SKILLS -->
+    <section class="section">
+      <div class="section-title">Core Competencies &amp; Skills</div>
+      <div class="skill-row">
+        <span class="skill-label">HR &amp; Talent Acquisition:</span> End-to-End Recruitment, Sourcing &amp; Screening, Interview Scheduling, Onboarding &amp; Induction, National Internship Program Management, Employee Engagement
+      </div>
+      <div class="skill-row">
+        <span class="skill-label">HR Operations &amp; Analytics:</span> HRMS Software, Employee Records &amp; Payroll Processing, Performance Appraisal (KRAs &amp; KPIs), HR Dashboards &amp; Attrition Tracking, Manpower Planning, Policy Compliance
+      </div>
+      <div class="skill-row">
+        <span class="skill-label">Technical Tools:</span> Power BI, Microsoft Excel, Microsoft Word, Microsoft PowerPoint
+      </div>
+      <div class="skill-row">
+        <span class="skill-label">Languages:</span> English, Kannada, Hindi, Malayalam, Tamil
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section class="section">
+      <div class="section-title">Work Experience</div>
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title">Junior Officer (Human Resources)</span> &mdash;
+            <span class="entry-org">Manappuram Finance Ltd (H.O.), Thrissur</span>
+          </div>
+          <div class="entry-date">March 2024 &ndash; June 2025</div>
+        </div>
+        <ul>
+          <li>Managed end-to-end recruitment lifecycle including candidate sourcing, screening, interview scheduling, and stakeholder follow-ups.</li>
+          <li>Facilitated smooth onboarding, documentation, and induction programs for <strong>500+ new hires</strong>, ensuring policy compliance.</li>
+          <li>Conducted online assessments for new hires and served as <strong>Single Point of Contact (SPOC)</strong> for the National Internship Program managing <strong>300+ candidates</strong>.</li>
+          <li>Led Pan-India vacancy tracking initiatives, successfully <strong>reducing staff shortage by 80%</strong> through proactive manpower monitoring.</li>
+          <li>Prepared quarterly HR analytics dashboards (Excel &amp; Power BI) tracking attrition, joining trends, and manpower gaps for management review.</li>
+          <li>Assisted in departmental restructuring and developed updated organisational hierarchy charts.</li>
+          <li>Coordinated the performance appraisal process by collecting KRAs and defining measurable KPIs for <strong>50+ roles</strong>.</li>
+          <li>Administered employee records in HRMS, supported payroll processing, and ensured branch-level HR policy compliance.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- INTERNSHIP -->
+    <section class="section">
+      <div class="section-title">Internship</div>
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title">Human Resource Intern</span> &mdash;
+            <span class="entry-org">Carewell Hospital, Kasaragod</span>
+          </div>
+        </div>
+        <ul>
+          <li>Supported day-to-day hospital HR operations, employee record maintenance, and recruitment &amp; onboarding coordination.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section">
+      <div class="section-title">Education</div>
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title">Master of Business Administration (MBA) &ndash; HR &amp; Marketing</span>
+          </div>
+          <div class="entry-date">2021 &ndash; 2023</div>
+        </div>
+        <div class="entry-sub">A. J. Institute of Management (Mangalore University) &bull; Score: <strong>73%</strong></div>
+      </div>
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title">Bachelor of Commerce (B.Com &ndash; Co-operation)</span>
+          </div>
+          <div class="entry-date">2018 &ndash; 2021</div>
+        </div>
+        <div class="entry-sub">GPMGC Manjeshwar (Kannur University) &bull; Score: <strong>82%</strong></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS & CERTIFICATIONS -->
+    <div class="two-col">
+      <section class="section">
+        <div class="section-title">Academic Projects</div>
+        <ul>
+          <li>A study on <strong>career progression and planning</strong> with special reference to Cygnus Solutions Pvt. Ltd.</li>
+          <li>A study on <strong>mobile data consumption among youth</strong> before and after lockdown.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <div class="section-title">Certifications</div>
+        <ul>
+          <li><strong>CPBFI Training (96 Hours)</strong> &mdash; Bajaj Finserv Ltd</li>
+          <li><strong>Human Resource Management</strong></li>
+          <li><strong>Microsoft Excel</strong></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+  <script>
+    if (window.location.search.includes('print=1')) {
+      window.addEventListener('load', function () {
+        setTimeout(function () { window.print(); }, 250);
+      });
+    }
+  </script>
+</body>
+</html>
